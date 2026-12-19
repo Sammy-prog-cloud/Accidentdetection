@@ -22,4 +22,4 @@ This repository contains the source code and project files for the **Accident De
 ## How to Run
 1. Clone or download this repository:
    ```bash
-   git clone [https://github.com/Sammy-prog-cloud/Accidentdetection.git](https://github.com/Sammy-prog-cloud/Accidentdetection.git)
+   git clone https://github.com/Sammy-prog-cloud/Accidentdetection.git
